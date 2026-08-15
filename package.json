@@ -1,0 +1,59 @@
+{
+  "name": "@t3-tools/clodo-cli",
+  "version": "0.1.0",
+  "description": "Minimal Clodo CLI and relay for Hermes agents.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/T3-Content/clodo-cli.git"
+  },
+  "homepage": "https://github.com/T3-Content/clodo-cli#readme",
+  "bugs": {
+    "url": "https://github.com/T3-Content/clodo-cli/issues"
+  },
+  "keywords": [
+    "clodo",
+    "effect",
+    "hermes",
+    "cloudflare-workers"
+  ],
+  "type": "module",
+  "bin": {
+    "clodo": "dist/cli/main.js"
+  },
+  "files": [
+    "dist/cli",
+    "dist/shared",
+    "skills/clodo",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.cli.json",
+    "check": "tsc -p tsconfig.cli.json --noEmit && tsc -p tsconfig.worker.json --noEmit",
+    "test": "vitest run",
+    "worker:types": "wrangler types",
+    "worker:dev": "wrangler dev",
+    "worker:deploy": "wrangler deploy",
+    "worker:dry-run": "wrangler deploy --dry-run",
+    "db:migrate:local": "wrangler d1 migrations apply clodo-relay --local",
+    "db:migrate:remote": "wrangler d1 migrations apply clodo-relay --remote",
+    "pack": "pnpm build && npm pack"
+  },
+  "dependencies": {
+    "@effect/platform-node": "4.0.0-rc.109",
+    "effect": "4.0.0-rc.109"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20260814.1",
+    "@effect/vitest": "4.0.0-rc.109",
+    "@types/node": "26.2.0",
+    "typescript": "7.0.2",
+    "vitest": "4.1.10",
+    "wrangler": "^4.0.0"
+  },
+  "packageManager": "pnpm@11.21.0",
+  "license": "MIT"
+}

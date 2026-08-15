@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.wrangler/
+*.tgz
+worker-configuration.d.ts
+.env
+.dev.vars
+work/
+outputs/

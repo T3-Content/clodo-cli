@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clodo research"
+  short_description: "Find and enrich company contacts with Clodo"
+  default_prompt: "Use Clodo to find relevant developer relations contacts for this company."

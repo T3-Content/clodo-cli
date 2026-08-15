@@ -1,0 +1,5 @@
+CLODO_API_KEY=ck_live_replace_me
+CLODO_WEBHOOK_SECRET=whsec_replace_me
+ENROLLMENT_TOKEN=replace_with_a_long_random_value
+TOKEN_PEPPER=replace_with_another_long_random_value
+MAX_JOB_CREDITS=500

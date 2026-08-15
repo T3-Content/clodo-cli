@@ -1,0 +1,10 @@
+allowBuilds:
+  esbuild: true
+  msgpackr-extract: false
+  workerd: true
+minimumReleaseAgeExclude:
+  - '@cloudflare/workers-types@5.20260814.1'
+  - '@effect/platform-node-shared@4.0.0-rc.109'
+  - '@effect/platform-node@4.0.0-rc.109'
+  - '@effect/vitest@4.0.0-rc.109'
+  - effect@4.0.0-rc.109
